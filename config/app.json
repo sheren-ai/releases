@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-14",
   "home": {
     "title": "舍人",
@@ -21,7 +21,7 @@
           "title": "智能帮手",
           "menu": "bottom",
           "enabled": true,
-          "nav": "left",
+          "nav": "top",
           "children": [
             {
               "id": "chat",
