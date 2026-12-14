@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-14",
   "home": {
     "title": "舍人",
@@ -17,28 +17,37 @@
       "admin": "智能帮手 · 后台",
       "pages": [
         {
-          "id": "chat",
-          "title": "对话",
-          "menu": "top",
-          "enabled": true
-        },
-        {
-          "id": "files",
-          "title": "文件",
-          "menu": "top",
-          "enabled": true
-        },
-        {
-          "id": "schedule",
-          "title": "定时任务",
+          "id": "agent",
+          "title": "智能帮手",
           "menu": "bottom",
-          "enabled": true
-        },
-        {
-          "id": "settings",
-          "title": "设置",
-          "menu": "bottom",
-          "enabled": true
+          "enabled": true,
+          "nav": "left",
+          "children": [
+            {
+              "id": "chat",
+              "title": "对话",
+              "menu": "inner",
+              "enabled": true
+            },
+            {
+              "id": "files",
+              "title": "文件",
+              "menu": "inner",
+              "enabled": true
+            },
+            {
+              "id": "schedule",
+              "title": "定时任务",
+              "menu": "inner",
+              "enabled": true
+            },
+            {
+              "id": "settings",
+              "title": "设置",
+              "menu": "inner",
+              "enabled": true
+            }
+          ]
         }
       ]
     },
