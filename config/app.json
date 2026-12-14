@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-14",
   "home": {
     "title": "舍人",
@@ -14,16 +14,48 @@
       "name": "智能帮手",
       "desc": "对话、文件夹管理、按 AGENTS.md 落 MD",
       "enabled": true,
-      "menu": "bottom",
-      "admin": "智能帮手 · 后台"
+      "admin": "智能帮手 · 后台",
+      "pages": [
+        {
+          "id": "chat",
+          "title": "对话",
+          "menu": "top",
+          "enabled": true
+        },
+        {
+          "id": "files",
+          "title": "文件",
+          "menu": "top",
+          "enabled": true
+        },
+        {
+          "id": "schedule",
+          "title": "定时任务",
+          "menu": "bottom",
+          "enabled": true
+        },
+        {
+          "id": "settings",
+          "title": "设置",
+          "menu": "bottom",
+          "enabled": true
+        }
+      ]
     },
     {
       "id": "hello",
       "name": "示例插件",
       "desc": "动态加载演示，可从 APK 装/卸",
       "enabled": true,
-      "menu": "top",
-      "admin": "示例插件 · 后台"
+      "admin": "示例插件 · 后台",
+      "pages": [
+        {
+          "id": "main",
+          "title": "示例插件",
+          "menu": "left",
+          "enabled": true
+        }
+      ]
     }
   ]
 }
