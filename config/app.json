@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-14",
+  "home": {
+    "title": "舍人",
+    "subtitle": "说一句，记三本账"
+  },
+  "profile": {
+    "defaultNickname": "Jack"
+  },
+  "plugins": [
+    {
+      "id": "agent",
+      "name": "智能帮手",
+      "desc": "对话、文件夹管理、按 AGENTS.md 落 MD",
+      "enabled": true
+    }
+  ]
+}

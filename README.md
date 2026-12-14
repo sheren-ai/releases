@@ -23,3 +23,7 @@ App 启动时会读本仓库的 `releases/latest` 检查更新。
 ## 插件包
 
 plugins/ 放插件包与索引（index.json），由项目管理仓打包后复制过来。格式、版本规则、发布与回滚见 [plugins/README.md](plugins/README.md)。
+
+## 配置
+
+config/app.json 是 App 配置中心读的公开副本（首页 / 我的 / 插件清单），源文件在项目管理仓，改完同步过来即可。
