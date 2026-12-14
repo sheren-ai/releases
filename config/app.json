@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-14",
   "home": {
     "title": "舍人",
@@ -13,13 +13,17 @@
       "id": "agent",
       "name": "智能帮手",
       "desc": "对话、文件夹管理、按 AGENTS.md 落 MD",
-      "enabled": true
+      "enabled": true,
+      "menu": "bottom",
+      "admin": "智能帮手 · 后台"
     },
     {
       "id": "hello",
       "name": "示例插件",
       "desc": "动态加载演示，可从 APK 装/卸",
-      "enabled": true
+      "enabled": true,
+      "menu": "top",
+      "admin": "示例插件 · 后台"
     }
   ]
 }
