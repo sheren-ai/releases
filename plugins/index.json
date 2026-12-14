@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-14T02:21:11Z",
+  "baseUrl": "./",
+  "plugins": [
+    {
+      "id": "agent",
+      "name": "智能帮手",
+      "version": "0.1.0",
+      "minApp": 1,
+      "entry": "agent",
+      "description": "对话、文件夹管理、按 AGENTS.md 落 MD",
+      "permissions": [
+        "network",
+        "files"
+      ],
+      "file": "agent-0.1.0.zip",
+      "size": 939,
+      "sha256": "66e37d28ec1612234a00f8081ecd209a4c6c212aa0ead640a8b4a9085c8f5147",
+      "publishedAt": "2026-12-14",
+      "notes": "首个官方插件。v1 是配置+模板资源包，代码在 App 内。"
+    }
+  ]
+}

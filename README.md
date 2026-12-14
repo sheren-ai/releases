@@ -19,3 +19,7 @@ App 启动时会读本仓库的 `releases/latest` 检查更新。
 | 小程序 | — | 预留 |
 
 > 预留渠道先不启用、不发版；哪条要上，就在源码仓 workflow 里加对应构建任务，产物仍发本仓 Release。
+
+## 插件包
+
+plugins/ 放插件包与索引（index.json），由项目管理仓打包后复制过来。格式、版本规则、发布与回滚见 [plugins/README.md](plugins/README.md)。
