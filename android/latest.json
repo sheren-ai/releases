@@ -1,9 +1,9 @@
 {
-    "versionCode":  25,
-    "versionName":  "0.7.10",
+    "versionCode":  26,
+    "versionName":  "0.7.11",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.10/sheren-0.7.10.apk",
-    "sizeBytes":  66630995,
-    "sha256":  "28fc7d6237eb6d7252e8970f31fbb18d38fa20777c155d375821a9d702e05997",
-    "notes":  "Android 0.7.10：修复更新下载卡 0——更新清单仍读 releases 仓，但 APK 优先从 sheren.0xii.com 下载，失败再回退 GitHub Release 资产；0.7.9 的 GitHub 资产下载在手机网络下超时。其余同 0.7.9（数据接入 A 第一版等）。"
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.11/sheren-0.7.11.apk",
+    "sizeBytes":  64941327,
+    "sha256":  "97c2a56bfa70a87cea04b467534c80fcf9a8bfb76a20b39bb5c08fbbc92c65be",
+    "notes":  "Android 0.7.11：数据接入「OPPO 健康」升级为「运动健康」维度，可选 OPPO 健康 / 华为健康（均走 Health Connect，按来源分别显示）；运动健康页可读取手机已配对的蓝牙手表 / 手环，把型号上报给后台自动收录（只记型号，不上传地址 / 序列号 / 账号）；后台自动维护支持设备型号列表。华为 Health Kit 直连暂未接入。"
 }
