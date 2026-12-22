@@ -13,13 +13,13 @@ App 启动时会读本仓库**最新 Release 的 `latest.json` 资产**检查更
 3. 把同一份清单写入 `android/latest.json` 并提交；
 4. 把 APK / `latest.json` 同步到 `sheren.0xii.com` 的 `/download/` 作为回退（并更新 sheren 仓 `web/public/download/android/latest.json`）。
 
-清单字段：`versionCode` / `versionName` / `apkUrl`（绝对地址）/ `sizeBytes` / `sha256` / `notes`。
+清单字段：`versionCode` / `versionName` / `apkUrl` / `mirrorUrl` / `sizeBytes` / `sha256` / `notes`。0.7.10 起 `apkUrl` 指向 `sheren.0xii.com` 国内镜像，`mirrorUrl` 指向 GitHub Release APK 资产（先下 `apkUrl`，失败回退 `mirrorUrl`）；`latest.json` 仍由 releases 仓最新 Release 提供。
 
 ## 渠道
 
 | 渠道 | 产物 | 状态 |
 |---|---|---|
-| Android | APK | ✅ 已启用（release-signed APK 手动发；0.7.8 起 App 读本仓最新 Release 的 latest.json） |
+| Android | APK | ✅ 已启用（release-signed APK 手动发；0.7.8 起 App 读本仓最新 Release 的 latest.json；0.7.10 起 APK 优先国内镜像） |
 | Windows | exe | 预留 |
 | 手表 | APK | 预留 |
 | iOS | ipa | 预留 |

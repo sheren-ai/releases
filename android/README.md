@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：`0.7.9`（versionCode 24）。
+当前版本：`0.7.10`（versionCode 25）。
 
 ## 资产
 
@@ -11,21 +11,24 @@
 
 ```json
 {
-  "versionCode": 24,
-  "versionName": "0.7.9",
-  "apkUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.9/sheren-0.7.9.apk",
-  "sizeBytes": 64892107,
-  "sha256": "543947370e9feae9555c48dc39351dbbbfc0ad805ef3703ab25cba4d63ba5e93",
+  "versionCode": 25,
+  "versionName": "0.7.10",
+  "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
+  "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.10/sheren-0.7.10.apk",
+  "sizeBytes": 66630995,
+  "sha256": "28fc7d6237eb6d7252e8970f31fbb18d38fa20777c155d375821a9d702e05997",
   "notes": "更新说明"
 }
 ```
 
 App 读 `releases/latest/download/latest.json`；失败回退 `https://sheren.0xii.com/download/android/latest.json`。
 
+0.7.10 起清单的 `apkUrl` 优先写国内镜像 `https://sheren.0xii.com/download/sheren-native.apk`，`mirrorUrl` 写 GitHub Release 资产作为回退（`UpdateManager` 先下 `apkUrl`，失败再下 `mirrorUrl`）。GitHub 资产在手机网络下会超时，不要再把 `apkUrl` 写成 `release-assets.githubusercontent.com`。
+
 ## 发版检查
 
 1. release APK 签名验证通过，`aapt2 dump badging` 的 versionCode/versionName 与清单一致；
 2. 计算 APK sizeBytes / sha256 写入清单；
-3. 创建 GitHub Release 并上传 APK + latest.json；
+3. 创建 GitHub Release 并上传 APK + latest.json（manifest 的 `apkUrl` 写 sheren 镜像、`mirrorUrl` 写 GitHub 资产）；
 4. 更新本目录 `android/latest.json`；
 5. 同步 sheren.0xii.com 的 latest.json / APK 作为回退。

@@ -1,8 +1,9 @@
 {
-    "versionCode":  24,
-    "versionName":  "0.7.9",
-    "apkUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.9/sheren-0.7.9.apk",
-    "sizeBytes":  64892107,
-    "sha256":  "543947370e9feae9555c48dc39351dbbbfc0ad805ef3703ab25cba4d63ba5e93",
-    "notes":  "Android 0.7.9：本地条目缓存 content_hash 字段加密（Android Keystore AES-GCM）；保留 0.7.8 功能（releases 仓更新源、数据接入 A 第一版、私密空间相机扫码权限/WebView 权限处理、本地条目字段加密等）。"
+    "versionCode":  25,
+    "versionName":  "0.7.10",
+    "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.10/sheren-0.7.10.apk",
+    "sizeBytes":  66630995,
+    "sha256":  "28fc7d6237eb6d7252e8970f31fbb18d38fa20777c155d375821a9d702e05997",
+    "notes":  "Android 0.7.10：修复更新下载卡 0——更新清单仍读 releases 仓，但 APK 优先从 sheren.0xii.com 下载，失败再回退 GitHub Release 资产；0.7.9 的 GitHub 资产下载在手机网络下超时。其余同 0.7.9（数据接入 A 第一版等）。"
 }
