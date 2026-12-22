@@ -1,0 +1,8 @@
+{
+    "versionCode":  23,
+    "versionName":  "0.7.8",
+    "apkUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.8/sheren-0.7.8.apk",
+    "sizeBytes":  66630991,
+    "sha256":  "55e294b1d5f5a507b27bc9134797d68297034e6a1bc0e66d3fb50a78dbd04b1e",
+    "notes":  "Android 0.7.8：应用内更新改读 releases 仓最新 Release 的 latest.json（GitHub 不通时回退 sheren.0xii.com）；其余同 0.7.7（数据接入 A 第一版：手机使用 / OPPO 健康 Health Connect / 欧路词典 / 百度网盘仅时长 / 记账通知；数据本地加密）。"
+}

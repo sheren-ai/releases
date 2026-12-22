@@ -2,23 +2,32 @@
 
 安装包发布页，只放构建产物。源码在 `sheren-ai/sheren`。
 
-App 启动时会读本仓库的 `releases/latest` 检查更新。
+App 启动时会读本仓库**最新 Release 的 `latest.json` 资产**检查更新（`releases/latest/download/latest.json`）；GitHub 不通时回退 `https://sheren.0xii.com/download/android/latest.json`。
 
 ## 发版
 
-推 `v*` tag 到源码仓库会触发 workflow，构建 APK 并发布到这里。
+当前没有自动构建 workflow（源码仓私有、release 签名 keystore 不进 GitHub）。发版时在本地/服务器构建 release-signed APK，然后：
+
+1. 在本仓创建 Release（tag `v<version>`）；
+2. 上传 `sheren-<version>.apk` 和 `latest.json` 两个资产；
+3. 把同一份清单写入 `android/latest.json` 并提交；
+4. 把 APK / `latest.json` 同步到 `sheren.0xii.com` 的 `/download/` 作为回退（并更新 sheren 仓 `web/public/download/android/latest.json`）。
+
+清单字段：`versionCode` / `versionName` / `apkUrl`（绝对地址）/ `sizeBytes` / `sha256` / `notes`。
 
 ## 渠道
 
 | 渠道 | 产物 | 状态 |
 |---|---|---|
-| Android | APK | ✅ 已启用（workflow 自动发；当前为 debug 签名，正式 keystore 后切换） |
+| Android | APK | ✅ 已启用（release-signed APK 手动发；0.7.8 起 App 读本仓最新 Release 的 latest.json） |
 | Windows | exe | 预留 |
 | 手表 | APK | 预留 |
 | iOS | ipa | 预留 |
 | 小程序 | — | 预留 |
 
 > 预留渠道先不启用、不发版；哪条要上，就在源码仓 workflow 里加对应构建任务，产物仍发本仓 Release。
+
+Android 产物约定见 [android/README.md](android/README.md)。
 
 ## 插件包
 
