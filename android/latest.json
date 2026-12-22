@@ -1,8 +1,8 @@
 {
-    "versionCode":  23,
-    "versionName":  "0.7.8",
-    "apkUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.8/sheren-0.7.8.apk",
-    "sizeBytes":  66630991,
-    "sha256":  "55e294b1d5f5a507b27bc9134797d68297034e6a1bc0e66d3fb50a78dbd04b1e",
-    "notes":  "Android 0.7.8：应用内更新改读 releases 仓最新 Release 的 latest.json（GitHub 不通时回退 sheren.0xii.com）；其余同 0.7.7（数据接入 A 第一版：手机使用 / OPPO 健康 Health Connect / 欧路词典 / 百度网盘仅时长 / 记账通知；数据本地加密）。"
+    "versionCode":  24,
+    "versionName":  "0.7.9",
+    "apkUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.9/sheren-0.7.9.apk",
+    "sizeBytes":  64892107,
+    "sha256":  "543947370e9feae9555c48dc39351dbbbfc0ad805ef3703ab25cba4d63ba5e93",
+    "notes":  "Android 0.7.9：本地条目缓存 content_hash 字段加密（Android Keystore AES-GCM）；保留 0.7.8 功能（releases 仓更新源、数据接入 A 第一版、私密空间相机扫码权限/WebView 权限处理、本地条目字段加密等）。"
 }

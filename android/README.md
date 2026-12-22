@@ -11,11 +11,11 @@
 
 ```json
 {
-  "versionCode": 23,
-  "versionName": "0.7.8",
-  "apkUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.8/sheren-0.7.8.apk",
-  "sizeBytes": 66630991,
-  "sha256": "55e294b1d5f5a507b27bc9134797d68297034e6a1bc0e66d3fb50a78dbd04b1e",
+  "versionCode": 24,
+  "versionName": "0.7.9",
+  "apkUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.9/sheren-0.7.9.apk",
+  "sizeBytes": 64892107,
+  "sha256": "543947370e9feae9555c48dc39351dbbbfc0ad805ef3703ab25cba4d63ba5e93",
   "notes": "更新说明"
 }
 ```
