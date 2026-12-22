@@ -1,9 +1,9 @@
 {
-    "versionCode":  27,
-    "versionName":  "0.7.12",
+    "versionCode":  28,
+    "versionName":  "0.7.13",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.12/sheren-0.7.12.apk",
-    "sizeBytes":  64941327,
-    "sha256":  "69f4a7c0edad42477e38b9758b533763d8a28d76726dba062e43333d702de1a5",
-    "notes":  "Android 0.7.12：设备型号列表、上报次数与系统信息移到后台管理页，App 只保留自己的已配对设备与上报；上报时检测蓝牙连接（connected），后台显示支持情况与连通状态；移除「不预设型号 / 用户上报自动维护」说明。运动健康 OPPO 健康 / 华为健康、设备型号自动收录同 0.7.11。"
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.13/sheren-0.7.13.apk",
+    "sizeBytes":  66680211,
+    "sha256":  "31082f0f4238d2a15a2ee42bb92c9e80acddd1e8554dbd6bb065f9aed909bd1a",
+    "notes":  "Android 0.7.13：数据接入精简（去掉百度网盘仅时长；已接入只显示「已接入」，已连接显示设备，去掉大段说明）；记账解析增强（支付宝交易提醒、退款/付款成功、千分位金额、收款方不误判收入、交易对方/分类、今日与本月汇总）；运动健康新增小米运动健康来源（Health Connect 体重/体脂）与华为健康导出导入。"
 }
