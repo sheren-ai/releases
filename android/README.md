@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：`0.7.8`（versionCode 23）。
+当前版本：`0.7.9`（versionCode 24）。
 
 ## 资产
 
