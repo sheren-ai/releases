@@ -1,9 +1,9 @@
 {
-    "versionCode":  33,
-    "versionName":  "0.7.18",
+    "versionCode":  34,
+    "versionName":  "0.7.19",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.18/sheren-0.7.18.apk",
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.19/sheren-0.7.19.apk",
     "sizeBytes":  66827727,
-    "sha256":  "bd98eb5807a4a5ef181b969da924f2eed1453fe33d95ab214f5c2f4ad1e473ec",
-    "notes":  "Android 0.7.18：AI 对话助手回答支持 Markdown 渲染（表格 / 列表 / 标题 / 代码块 / 引用 / 粗体 / 链接），表格表头浅蓝底、列宽自适应、数字列右对齐；Web 对话表格同步美化。"
+    "sha256":  "a47fe74301de1e8e573fd036efa7b491258feb6887ece904af0c2d06358a64ca",
+    "notes":  "Android 0.7.19：重新设计为暖纸 Material 3 Expressive 主题；首页改紧凑标题 + 单行 AI 输入条 + 平铺列表；导航从抽屉改为底部导航（首页 / 空间 / 我的），新增空间页；移除全局说一句 FAB；登录 / 设置 / 数据接入逻辑不变。"
 }

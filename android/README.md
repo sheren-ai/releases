@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：`0.7.18`（versionCode 33）。
+当前版本：`0.7.19`（versionCode 34）。
 
 ## 资产
 
@@ -11,12 +11,12 @@
 
 ```json
 {
-  "versionCode": 33,
-  "versionName": "0.7.18",
+  "versionCode": 34,
+  "versionName": "0.7.19",
   "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-  "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.18/sheren-0.7.18.apk",
+  "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.19/sheren-0.7.19.apk",
   "sizeBytes": 66827727,
-  "sha256": "bd98eb5807a4a5ef181b969da924f2eed1453fe33d95ab214f5c2f4ad1e473ec",
+  "sha256": "a47fe74301de1e8e573fd036efa7b491258feb6887ece904af0c2d06358a64ca",
   "notes": "更新说明"
 }
 ```
