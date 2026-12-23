@@ -1,9 +1,9 @@
 {
-    "versionCode":  32,
-    "versionName":  "0.7.17",
+    "versionCode":  33,
+    "versionName":  "0.7.18",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.17/sheren-0.7.17.apk",
-    "sizeBytes":  65072459,
-    "sha256":  "975025cba7dd1301312a528f4b3019c1d1711cf0c930f1e506ed2c7767002b08",
-    "notes":  "Android 0.7.17：数据接入同步到舍人个人空间（顶层「数据接入」页 + 11 个数据库 + AGENTS.md）；复用已有抖音 / 小红书 / 账单导入库，按唯一键幂等增量不重复；详情页显示「已同步到舍人」。"
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.18/sheren-0.7.18.apk",
+    "sizeBytes":  66827727,
+    "sha256":  "bd98eb5807a4a5ef181b969da924f2eed1453fe33d95ab214f5c2f4ad1e473ec",
+    "notes":  "Android 0.7.18：AI 对话助手回答支持 Markdown 渲染（表格 / 列表 / 标题 / 代码块 / 引用 / 粗体 / 链接），表格表头浅蓝底、列宽自适应、数字列右对齐；Web 对话表格同步美化。"
 }
