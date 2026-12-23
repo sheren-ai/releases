@@ -5,5 +5,5 @@
     "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.15/sheren-0.7.15.apk",
     "sizeBytes":  66778575,
     "sha256":  "7f67b0ce0e31f4a151ff39e95fbecfdedd47653b944e1f3ae1ced8a5e2adf194",
-    "notes":  "Android 0.7.15：数据接入新增抖音 / 小红书，支持多账号管理；扫码登录后拉取作品 / 笔记数据与账号数据，登录态与数据加密存本机。"
+    "notes":  "Android 0.7.15：首页 AI 发送后立即发出；数据接入新增抖音 / 小红书，支持多账号管理；扫码登录后拉取作品 / 笔记数据与账号数据，登录态与数据加密存本机。"
 }
