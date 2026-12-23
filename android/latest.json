@@ -1,9 +1,9 @@
 {
-    "versionCode":  30,
-    "versionName":  "0.7.15",
+    "versionCode":  31,
+    "versionName":  "0.7.16",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.15/sheren-0.7.15.apk",
-    "sizeBytes":  66778575,
-    "sha256":  "7f67b0ce0e31f4a151ff39e95fbecfdedd47653b944e1f3ae1ced8a5e2adf194",
-    "notes":  "Android 0.7.15：首页 AI 发送后立即发出；数据接入新增抖音 / 小红书，支持多账号管理；扫码登录后拉取作品 / 笔记数据与账号数据，登录态与数据加密存本机。"
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.16/sheren-0.7.16.apk",
+    "sizeBytes":  66794959,
+    "sha256":  "6d0dad1f5afcae518f53607977159f72ffe10f9772f86770eb2c7da02a94a8d6",
+    "notes":  "Android 0.7.16：AI 对话显示 token 预算、实际花费、TPS；顶部看 5 小时 / 本周 / 本月配额，点开看周限额；充值暂未接入。"
 }
