@@ -1,9 +1,9 @@
 ﻿{
-    "versionCode":  35,
-    "versionName":  "0.7.20",
+    "versionCode":  36,
+    "versionName":  "0.7.21",
     "apkUrl":  "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.20/sheren-0.7.20.apk",
-    "sizeBytes":  66827727,
-    "sha256":  "8052e25198e079d01ae7c0517c0f76d92c5c4ec74e29825839d467945363359f",
-    "notes":  "Android 0.7.20：额度 / 用量改版——AI 对话顶部配额改成三枚圆环胶囊（5 小时 / 本周 / 本月）；用量与配额页改三环 + 最近一次小票；回复下方用量改「本次消耗 · 生成速度 tokens/秒 · 输入 / 输出」，不再用 TPS 缩写。"
+    "mirrorUrl":  "https://github.com/sheren-ai/releases/releases/download/v0.7.21/sheren-0.7.21.apk",
+    "sizeBytes":  66811343,
+    "sha256":  "c33e92504c890385173dc2eb6a1b6e718b42b0558405842875afc9bc200d51c1",
+    "notes":  "Android 0.7.21：额度入口移到 AI 对话输入框左侧（小圆环 + 额度）；点击弹出用量与配额弹窗（三环 + 最近一次小票），页面不再常驻显示额度。"
 }
