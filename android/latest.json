@@ -1,9 +1,9 @@
 {
-    "versionCode": 39,
-    "versionName": "0.7.24",
+    "versionCode": 40,
+    "versionName": "0.7.25",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.24/sheren-0.7.24.apk",
-    "sizeBytes": 65105227,
-    "sha256": "ae9834fc26eb2c6cfb103a1a70ca7bc562c1d4585e1334ead031ddc9586bb1cb",
-    "notes": "Android 0.7.24：个人设置新增「AI 引导」tab；可勾选同意「AI 优化引导」（默认不勾选），查看已学到的引导、清除；与 Web 共用同一账号级引导。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.25/sheren-0.7.25.apk",
+    "sizeBytes": 65137999,
+    "sha256": "b06c85eec94308e78dd0e1433e6d83bda302ce4be03dd3fc376ec2a286c97fff",
+    "notes": "Android 0.7.25：数据接入自动同步可配频率（默认每天 00:00）；同步历史保留 30 天；错过后通知提醒并自动补跑；服务端批内查重（纯代码）。"
 }

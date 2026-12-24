@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：`0.7.22`（versionCode 37）。
+当前版本：`0.7.25`（versionCode 40）。
 
 ## 资产
 
