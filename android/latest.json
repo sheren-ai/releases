@@ -1,9 +1,9 @@
 {
-    "versionCode": 40,
-    "versionName": "0.7.25",
+    "versionCode": 41,
+    "versionName": "0.7.26",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.25/sheren-0.7.25.apk",
-    "sizeBytes": 65137999,
-    "sha256": "b06c85eec94308e78dd0e1433e6d83bda302ce4be03dd3fc376ec2a286c97fff",
-    "notes": "Android 0.7.25：数据接入自动同步可配频率（默认每天 00:00）；同步历史保留 30 天；错过后通知提醒并自动补跑；服务端批内查重（纯代码）。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.26/sheren-0.7.26.apk",
+    "sizeBytes": 66909675,
+    "sha256": "f91b1605ed509dd5f24eaf599934030215ef921c7c24290c3d4878c6e4010784",
+    "notes": "Android 0.7.26：欧路词典数据接入加强——欧路账号登录后读取背单词打卡 / 词书进度 / 每日新学·复习·时长（账号只存本机加密）；运动健康新增「补之前的数据」（Health Connect 历史回填，需重新授权读取历史）。"
 }
