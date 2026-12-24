@@ -1,9 +1,9 @@
 {
-    "versionCode": 37,
-    "versionName": "0.7.22",
+    "versionCode": 38,
+    "versionName": "0.7.23",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.22/sheren-0.7.22.apk",
-    "sizeBytes": 66811347,
-    "sha256": "7b6feb02951afeea69ed723d1bdb921927330e87d1d1275fe1b66a08844a8f52",
-    "notes": "Android 0.7.22：色调回到 C 清透（浅蓝画布 / 白色卡片 / 蓝色主色 #2E6BFF）；去掉搭子原型入口（底部导航回 首页 / 空间 / 我的）；额度弹窗、底部导航等布局保留。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.23/sheren-0.7.23.apk",
+    "sizeBytes": 66827731,
+    "sha256": "41e376c7522abae1256fc0c948b2b2e736f8ee04d10ae9cec0d0f61020bf0cb0",
+    "notes": "Android 0.7.23：按原型落地「搭子」tab（底部 首页 / 空间 / 搭子 / 我的）；进入后为原生标题栏 + 搭子 5 tab（首页 / 记录 / 排行 / 搭子 / 我的）；学习统计入口改走 App 内搭子。新增真实学习/锻炼记录、周/月/累计排行榜、搭子申请与设置。"
 }
