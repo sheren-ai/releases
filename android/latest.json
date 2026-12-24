@@ -1,9 +1,9 @@
 {
-    "versionCode": 41,
-    "versionName": "0.7.26",
+    "versionCode": 43,
+    "versionName": "0.7.28",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.26/sheren-0.7.26.apk",
-    "sizeBytes": 66909675,
-    "sha256": "f91b1605ed509dd5f24eaf599934030215ef921c7c24290c3d4878c6e4010784",
-    "notes": "Android 0.7.26：欧路词典数据接入加强——欧路账号登录后读取背单词打卡 / 词书进度 / 每日新学·复习·时长（账号只存本机加密）；运动健康新增「补之前的数据」（Health Connect 历史回填，需重新授权读取历史）。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.28/sheren-0.7.28.apk",
+    "sizeBytes": 35700575,
+    "sha256": "9c84cb1e933228421899ac0d1f9cecec1e85cae147f10a829166189047729c92",
+    "notes": "Android 0.7.28：舍人 Android 与舍人 DSH Go 拆成两个独立 App——本包是舍人 Android（不含 DSH Go 引擎）；舍人 DSH Go 请到 https://sheren.0xii.com/download 单独下载。两个 App 独立安装、独立更新，不再互相覆盖。"
 }
