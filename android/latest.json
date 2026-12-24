@@ -1,9 +1,9 @@
 {
-    "versionCode": 38,
-    "versionName": "0.7.23",
+    "versionCode": 39,
+    "versionName": "0.7.24",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.23/sheren-0.7.23.apk",
-    "sizeBytes": 66827731,
-    "sha256": "41e376c7522abae1256fc0c948b2b2e736f8ee04d10ae9cec0d0f61020bf0cb0",
-    "notes": "Android 0.7.23：按原型落地「搭子」tab（底部 首页 / 空间 / 搭子 / 我的）；进入后为原生标题栏 + 搭子 5 tab（首页 / 记录 / 排行 / 搭子 / 我的）；学习统计入口改走 App 内搭子。新增真实学习/锻炼记录、周/月/累计排行榜、搭子申请与设置。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.24/sheren-0.7.24.apk",
+    "sizeBytes": 65105227,
+    "sha256": "ae9834fc26eb2c6cfb103a1a70ca7bc562c1d4585e1334ead031ddc9586bb1cb",
+    "notes": "Android 0.7.24：个人设置新增「AI 引导」tab；可勾选同意「AI 优化引导」（默认不勾选），查看已学到的引导、清除；与 Web 共用同一账号级引导。"
 }
