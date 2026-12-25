@@ -1,9 +1,9 @@
 {
-    "versionCode": 43,
-    "versionName": "0.7.28-dshgo",
+    "versionCode": 44,
+    "versionName": "0.7.29-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.28.apk",
-    "sizeBytes": 237196065,
-    "sha256": "8d731fc24de00e64f4f1f0956c83d1f383ccbb3788765bd26c196f04793a9c51",
-    "notes": "舍人 DSH Go 0.7.28-dshgo：独立 App（包名 com.sheren.app.dshgo，独立签名），与舍人 Android 可同时安装、各自更新。内置 DSH Go 2.3.3 引擎与项目文件夹；首次打开 DSH Go 需解压约 900 MB 运行时。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.29.apk",
+    "sizeBytes": 237200653,
+    "sha256": "88675baf326347e1795fa70e5750426446c51c2bfa59d3f2a887593dbb416457",
+    "notes": "舍人 DSH Go 0.7.29-dshgo：首页 AI 操作框直接进本地的舍人 AI（自动进最近项目 / 默认项目并发送）；个人设置去掉 DSH Go tab，新增隐私说明（最下面淡灰小字注明 DSH Go Runtime 来源与 AGPL-3.0）；界面文案统一「舍人 AI」。"
 }

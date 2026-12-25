@@ -1,9 +1,9 @@
 {
-    "versionCode": 43,
-    "versionName": "0.7.28",
+    "versionCode": 44,
+    "versionName": "0.7.29",
     "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.28/sheren-0.7.28.apk",
-    "sizeBytes": 35700575,
-    "sha256": "9c84cb1e933228421899ac0d1f9cecec1e85cae147f10a829166189047729c92",
-    "notes": "Android 0.7.28：舍人 Android 与舍人 DSH Go 拆成两个独立 App——本包是舍人 Android（不含 DSH Go 引擎）；舍人 DSH Go 请到 https://sheren.0xii.com/download 单独下载。两个 App 独立安装、独立更新，不再互相覆盖。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
+    "sizeBytes": 35704423,
+    "sha256": "e40d0a2a6ebf560c48f2c425b85613aecd4675403268586bb702dac31163019c",
+    "notes": "舍人 Android 0.7.29：个人设置新增「隐私说明」；首页 AI 输入框占位改为「问舍人 AI，或记一句…」；自动调试说明文案统一「舍人 AI」。本包（舍人 Android）不内置 DSH Go 运行时；DSH Go 的首页 AI 框切换只在「舍人 DSH Go」0.7.29-dshgo。"
 }

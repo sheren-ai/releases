@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：`0.7.28`（versionCode 43）。
+当前版本：`0.7.29`（versionCode 44）。
 
 ## 两个 App（2026-12-25 起）
 
@@ -23,12 +23,12 @@ DSH Go 的 Release tag 固定用滚动 tag `dshgo-latest`，创建时 `--latest=
 
 ```json
 {
-  "versionCode": 43,
-  "versionName": "0.7.28",
+  "versionCode": 44,
+  "versionName": "0.7.29",
   "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
-  "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.28/sheren-0.7.28.apk",
-  "sizeBytes": 35700575,
-  "sha256": "9c84cb1e933228421899ac0d1f9cecec1e85cae147f10a829166189047729c92",
+  "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
+  "sizeBytes": 35704423,
+  "sha256": "e40d0a2a6ebf560c48f2c425b85613aecd4675403268586bb702dac31163019c",
   "notes": "更新说明"
 }
 ```
