@@ -1,9 +1,9 @@
 {
-    "versionCode": 44,
-    "versionName": "0.7.29-dshgo",
+    "versionCode": 45,
+    "versionName": "0.7.30-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.29.apk",
-    "sizeBytes": 237200653,
-    "sha256": "88675baf326347e1795fa70e5750426446c51c2bfa59d3f2a887593dbb416457",
-    "notes": "舍人 DSH Go 0.7.29-dshgo：首页 AI 操作框直接进本地的舍人 AI（自动进最近项目 / 默认项目并发送）；个人设置去掉 DSH Go tab，新增隐私说明（最下面淡灰小字注明 DSH Go Runtime 来源与 AGPL-3.0）；界面文案统一「舍人 AI」。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.30.apk",
+    "sizeBytes": 237213649,
+    "sha256": "717f2747c6b4d2640cb8df86af7e9d238305ba1e975905586d222f6c8d740bec",
+    "notes": "舍人 DSH Go 0.7.30-dshgo：首次进入舍人 AI 的权限引导（通知 / 后台保活，可跳过）；新增前台服务「舍人 AI 正在运行」，切后台继续处理，可点通知停止；项目页顶栏「权限」可重看。"
 }
