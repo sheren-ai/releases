@@ -1,9 +1,9 @@
 {
-    "versionCode": 50,
-    "versionName": "0.7.35-dshgo",
+    "versionCode": 51,
+    "versionName": "0.7.36-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.35.apk",
-    "sizeBytes": 237272317,
-    "sha256": "828ff9c349c1806a3ab03c925bd57f7af86aaef833a49d10a36dc6b64048d2a8",
-    "notes": "舍人 DSH Go 0.7.35-dshgo：修复「本地引擎登录失败」——本机引擎的登录 Cookie 交换改为 127.0.0.1 直连（不走系统代理）、超时更宽并自动重试；失败后点「重试」会重新交换 Cookie，不用重开 App。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.36.apk",
+    "sizeBytes": 237273029,
+    "sha256": "56ea96a2ecb3d29f2e120abc75a5a7d2c2b2cd2ab1854d33cd4f89abba6ce4c6",
+    "notes": "舍人 DSH Go 0.7.36-dshgo：新增「页面工坊」——舍人 AI 按数据把统计 / 看板写成 HTML（pages/index.html 总入口、pages/menu.json 左侧菜单），App 直接展示，页面文件变了自动刷新；首页新增「搭子」——读取当前账号的搭子数据到本地，第一次自动生成搭子统计页，之后点「AI 更新」重做，数据没变不重复提示。含 0.7.35 的本地引擎登录修复。"
 }
