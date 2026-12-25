@@ -1,9 +1,9 @@
 {
-    "versionCode": 46,
-    "versionName": "0.7.31-dshgo",
+    "versionCode": 47,
+    "versionName": "0.7.32-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.31.apk",
-    "sizeBytes": 237227625,
-    "sha256": "f32ec9aceec61a48d70a386f670dd389aede5d7641b226c85228fe5c0c23ed51",
-    "notes": "舍人 DSH Go 0.7.31-dshgo：新增「全部功能」→ DSH 官方网页版（会话历史 / 模型 / 插件 / 技能 / 工作区 / 设置）；新增「同步到舍人」可选开关（默认关，文本文件单向同步到个人空间「舍人 AI 同步」）。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.32.apk",
+    "sizeBytes": 237231957,
+    "sha256": "d6cd778cd5276900b9c44c777a52c3f32e1299bd2b556a48ab8b3b5695d37ed9",
+    "notes": "舍人 DSH Go 0.7.32-dshgo：首页改为本地项目（新建项目 → 进入项目工作）；默认关闭云同步，只读取本地数据、只在本地项目目录操作；不加载舍人云端首页。"
 }
