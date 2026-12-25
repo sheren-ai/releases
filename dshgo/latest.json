@@ -1,9 +1,9 @@
 {
-    "versionCode": 47,
-    "versionName": "0.7.32-dshgo",
+    "versionCode": 48,
+    "versionName": "0.7.33-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.32.apk",
-    "sizeBytes": 237231957,
-    "sha256": "d6cd778cd5276900b9c44c777a52c3f32e1299bd2b556a48ab8b3b5695d37ed9",
-    "notes": "舍人 DSH Go 0.7.32-dshgo：首页改为本地项目（新建项目 → 进入项目工作）；默认关闭云同步，只读取本地数据、只在本地项目目录操作；不加载舍人云端首页。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.33.apk",
+    "sizeBytes": 237233065,
+    "sha256": "da56ddc9ca201ab4466e5f8e3512c88e1174cb3ddf9eec4846d08829ac4506e9",
+    "notes": "舍人 DSH Go 0.7.33-dshgo：修复自动更新检查（先走 sheren.0xii.com 国内清单，不再等 GitHub 超时）；首页补回「检查更新」。首页仍是本地项目、云同步默认关闭。"
 }
