@@ -1,9 +1,9 @@
 {
-    "versionCode": 48,
-    "versionName": "0.7.33-dshgo",
+    "versionCode": 49,
+    "versionName": "0.7.34-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.33.apk",
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.34.apk",
     "sizeBytes": 237233065,
-    "sha256": "da56ddc9ca201ab4466e5f8e3512c88e1174cb3ddf9eec4846d08829ac4506e9",
-    "notes": "舍人 DSH Go 0.7.33-dshgo：修复自动更新检查（先走 sheren.0xii.com 国内清单，不再等 GitHub 超时）；首页补回「检查更新」。首页仍是本地项目、云同步默认关闭。"
+    "sha256": "61edcb77f3f1cfcb122ef20d8458af88f8d48aafc008e860355584ce055cb9b2",
+    "notes": "舍人 DSH Go 0.7.34-dshgo：修复自动更新检查——先走 sheren.0xii.com 国内清单，已是最新也不再等 GitHub 超时；首页补回「检查更新」。首页仍是本地项目、云同步默认关闭。"
 }

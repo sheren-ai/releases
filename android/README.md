@@ -1,6 +1,6 @@
 # Android 发布产物
 
-当前版本：舍人 Android `0.7.29`（versionCode 44）；舍人 DSH Go `0.7.33-dshgo`（versionCode 48）。
+当前版本：舍人 Android `0.7.29`（versionCode 44）；舍人 DSH Go `0.7.34-dshgo`（versionCode 49）。
 
 ## 两个 App（2026-12-25 起）
 
