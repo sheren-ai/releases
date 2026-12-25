@@ -1,9 +1,9 @@
 {
-    "versionCode": 49,
-    "versionName": "0.7.34-dshgo",
+    "versionCode": 50,
+    "versionName": "0.7.35-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.34.apk",
-    "sizeBytes": 237233065,
-    "sha256": "61edcb77f3f1cfcb122ef20d8458af88f8d48aafc008e860355584ce055cb9b2",
-    "notes": "舍人 DSH Go 0.7.34-dshgo：修复自动更新检查——先走 sheren.0xii.com 国内清单，已是最新也不再等 GitHub 超时；首页补回「检查更新」。首页仍是本地项目、云同步默认关闭。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.35.apk",
+    "sizeBytes": 237272317,
+    "sha256": "828ff9c349c1806a3ab03c925bd57f7af86aaef833a49d10a36dc6b64048d2a8",
+    "notes": "舍人 DSH Go 0.7.35-dshgo：修复「本地引擎登录失败」——本机引擎的登录 Cookie 交换改为 127.0.0.1 直连（不走系统代理）、超时更宽并自动重试；失败后点「重试」会重新交换 Cookie，不用重开 App。"
 }
