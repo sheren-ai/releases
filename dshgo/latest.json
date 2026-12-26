@@ -1,9 +1,9 @@
 {
-    "versionCode": 52,
-    "versionName": "0.7.37-dshgo",
-    "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.37.apk",
-    "sizeBytes": 304249277,
-    "sha256": "e9b4c85a5a8cea1184a32d746655f67708e730ccc2b25c0bec41940852287467",
-    "notes": "舍人 DSH Go 0.7.37-dshgo（Flutter UI 第一版）：前端全部改用 DSH Go 的 Flutter UI；界面里的「DSH Go」改名「舍人AI」；连接页新增「用舍人AI账号登录」——自动接入你自己的舍人 AI 模型并连接舍人工作区（笔记 / 页面 / 数据库 / 搜索 / 文件等 MCP 能力）。引擎核心 / runtime 未改。首次进入新 UI 需重新登录一次；旧 Compose 版的项目 / 页面 / 搭子不在新 UI 里。本包在 12GB 内存下关闭 R8/lint 构建，体积 304MB。"
+    "versionCode": 53,
+    "versionName": "0.7.38-dshgo",
+    "apkUrl": "/download/sheren-dshgo.apk",
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.38.apk",
+    "sizeBytes": 305045835,
+    "sha256": "e8cbc4dcb558f279accc0f03525652256318393df391a7cd1fbd9d4a323925f4",
+    "notes": "舍人AI DSH Go 0.7.38-dshgo（本地项目数据 + 统计）：自动建本地大项目「舍人AI」和可分层的子项目；数据只在手机本机项目里。新增「统计」「项目」抽屉入口：展示数据总览 + 分门别类 HTML 统计（index.html 自动汇总 AI 写的 HTML）。支持手机使用、Health Connect 运动健康（OPPO / 华为 / 小米来源）、微信 / 支付宝通知实时支付捕获 + 无障碍补充；可一次性只读导入之前舍人 App 的 11 个数据接入库。需要重新授权对应权限；旧的舍人 Android App 不动；引擎 runtime 未改。"
 }
