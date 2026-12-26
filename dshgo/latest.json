@@ -1,9 +1,9 @@
 {
-    "versionCode": 51,
-    "versionName": "0.7.36-dshgo",
+    "versionCode": 52,
+    "versionName": "0.7.37-dshgo",
     "apkUrl": "https://sheren.0xii.com/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.36.apk",
-    "sizeBytes": 237273029,
-    "sha256": "56ea96a2ecb3d29f2e120abc75a5a7d2c2b2cd2ab1854d33cd4f89abba6ce4c6",
-    "notes": "舍人 DSH Go 0.7.36-dshgo：新增「页面工坊」——舍人 AI 按数据把统计 / 看板写成 HTML（pages/index.html 总入口、pages/menu.json 左侧菜单），App 直接展示，页面文件变了自动刷新；首页新增「搭子」——读取当前账号的搭子数据到本地，第一次自动生成搭子统计页，之后点「AI 更新」重做，数据没变不重复提示。含 0.7.35 的本地引擎登录修复。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.37.apk",
+    "sizeBytes": 304249277,
+    "sha256": "e9b4c85a5a8cea1184a32d746655f67708e730ccc2b25c0bec41940852287467",
+    "notes": "舍人 DSH Go 0.7.37-dshgo（Flutter UI 第一版）：前端全部改用 DSH Go 的 Flutter UI；界面里的「DSH Go」改名「舍人AI」；连接页新增「用舍人AI账号登录」——自动接入你自己的舍人 AI 模型并连接舍人工作区（笔记 / 页面 / 数据库 / 搜索 / 文件等 MCP 能力）。引擎核心 / runtime 未改。首次进入新 UI 需重新登录一次；旧 Compose 版的项目 / 页面 / 搭子不在新 UI 里。本包在 12GB 内存下关闭 R8/lint 构建，体积 304MB。"
 }
