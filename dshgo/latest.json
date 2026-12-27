@@ -1,9 +1,9 @@
 {
-    "versionCode": 61,
-    "versionName": "0.7.46-dshgo",
+    "versionCode": 62,
+    "versionName": "0.7.47-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.46.apk",
-    "sizeBytes": 305185234,
-    "sha256": "f86ad0fdd277ea32133043c3c009a4c30036fc14594a1b1c7ba469cfe945e3fc",
-    "notes": "舍人AI DSH Go 0.7.46-dshgo：OpenDesign Go 模型进入聊天选择器 + 新对话默认——修复本地引擎连上后 OpenDesign Go 的模型没进模型目录（聊天里只能看到舍人AI）的问题；配置 OpenDesign Go 后，对话框选模型和「新对话默认」都能看到它获取到的模型并切换；旧默认残留的思考深度会自动清掉。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.47.apk",
+    "sizeBytes": 305185893,
+    "sha256": "3e1c9550a4bef319f0d5783c8e1a05585b3aab1bee3ae7b9d926697b62a6d3de",
+    "notes": "舍人AI DSH Go 0.7.47-dshgo：① 统计页返回先按 HTML 历史走（子页 → 统计首页 → 再回首页；系统返回和顶栏返回都一样，刷新后重置）；② 找回 0.7.43 改默认项目路径后找不到的旧会话（旧目录的会话重新显示在抽屉里）；③ 修点「支付通知」去系统设置后回来掉登录（舍人AI 登录状态跨重启保留），支付通知改用独立监听（不依赖伴侣开关）。另含 0.7.46 的 OpenDesign Go 模型进聊天选择器 / 新对话默认修复。"
 }
