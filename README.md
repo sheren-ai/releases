@@ -6,10 +6,10 @@ App 启动时会读本仓库**最新 Release 的 `latest.json` 资产**检查更
 
 **两个独立 App，两条更新通道**：
 
-| App | 包名 | 更新清单（GitHub → 站点回退） | APK |
+| App | 包名 | 更新清单（检查顺序） | APK |
 |---|---|---|---|
 | 舍人 Android | `com.sheren.app` | `releases/latest/download/latest.json` → `/download/android/latest.json` | `/download/sheren-native.apk` |
-| 舍人 DSH Go | `com.sheren.app.dshgo` | `releases/download/dshgo-latest/latest.json` → `/download/dshgo/latest.json` | `/download/sheren-dshgo.apk` |
+| 舍人 DSH Go | `com.sheren.app.dshgo` | `/download/dshgo/latest.json` → `releases/download/dshgo-latest/latest.json`（站点失败才用 GitHub） | `/download/sheren-dshgo.apk`（失败回退 GitHub `dshgo-latest` 同版本 APK） |
 
 两个 App 的包名、签名证书、更新清单、APK 链接都不同，可以同时安装、各自更新。
 
