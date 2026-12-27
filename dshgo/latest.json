@@ -1,9 +1,9 @@
 {
-    "versionCode": 60,
-    "versionName": "0.7.45-dshgo",
+    "versionCode": 61,
+    "versionName": "0.7.46-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.45.apk",
-    "sizeBytes": 305184927,
-    "sha256": "def88e10c225fa7dd445a1938c250d2bf8555186fc744eadacfa4fdd2b60419f",
-    "notes": "舍人AI DSH Go 0.7.45-dshgo：GitHub 与 SSH 页改版——仓库支持分类（全部 / 私有 / 公开 / 我的 / 组织·协作），本机仓库支持分类；支持勾选多个仓库批量拉取 / 更新；点「拉取」后台直接 git clone / git pull，不再需要打开终端按回车；显示成功 / 失败结果和原因，可点「查看文件」直接浏览代码。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.46.apk",
+    "sizeBytes": 305185234,
+    "sha256": "f86ad0fdd277ea32133043c3c009a4c30036fc14594a1b1c7ba469cfe945e3fc",
+    "notes": "舍人AI DSH Go 0.7.46-dshgo：OpenDesign Go 模型进入聊天选择器 + 新对话默认——修复本地引擎连上后 OpenDesign Go 的模型没进模型目录（聊天里只能看到舍人AI）的问题；配置 OpenDesign Go 后，对话框选模型和「新对话默认」都能看到它获取到的模型并切换；旧默认残留的思考深度会自动清掉。"
 }
