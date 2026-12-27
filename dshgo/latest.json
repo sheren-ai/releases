@@ -1,9 +1,9 @@
 {
-    "versionCode": 63,
-    "versionName": "0.7.48-dshgo",
+    "versionCode": 64,
+    "versionName": "0.7.49-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.48.apk",
-    "sizeBytes": 305195686,
-    "sha256": "e9b2ed00ed37114c4f9358f434caf5f6efd772d4bc392664cabf637fe90d9e12",
-    "notes": "舍人AI DSH Go 0.7.48-dshgo：修 GitHub 拉取提示「当前引擎不支持后台终端」——Host 终端不可用时自动改用会话终端后台执行 git clone / git pull，不再需要开终端；批量拉取照旧。新增「拉取设置」：可改默认拉取目录（默认项目内 code，支持相对项目根或 /root/ 下绝对路径），并支持克隆任意 Git 地址（GitHub / GitLab / Gitee / 自建 Git 的 HTTPS / SSH 地址）。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.49.apk",
+    "sizeBytes": 305202529,
+    "sha256": "733404829c36da50a3ce143f8fcaa831d9317c82731f0b141fd3c6a8262eb9ce",
+    "notes": "舍人AI DSH Go 0.7.49-dshgo：GitHub 拉取任务移到 App 级，返回上一页再进仍继续拉取，并显示实时进度（正在克隆 / 拉取 / 更新 + 接收对象 / 处理差异等阶段和百分比）；批量拉取继续跑完，结果卡保留；凭据不再被重进页面重复重写。"
 }
