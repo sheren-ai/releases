@@ -1,9 +1,9 @@
 {
-    "versionCode": 55,
-    "versionName": "0.7.40-dshgo",
+    "versionCode": 56,
+    "versionName": "0.7.41-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.40.apk",
-    "sizeBytes": 305046739,
-    "sha256": "affe3d461eb9cf87b2bdc855f85928a96818316911f756f9dd234a11a12e44a8",
-    "notes": "舍人AI DSH Go 0.7.40-dshgo：首页聊天页面新增「统计」按钮（新对话空态和已有对话的顶栏都有），点开直接看统计数据（统计总入口全屏显示，旧数据先显示、后台刷新）。原来的权限与数据源管理在统计页右上角「数据源与权限」。只改 DSH Go，本地数据、登录与引擎不受影响。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.41.apk",
+    "sizeBytes": 305120626,
+    "sha256": "ff9e418b5375015d432bf1f5248e43098e90274f4d69c5f7009bbccaad4745f8",
+    "notes": "舍人AI DSH Go 0.7.41-dshgo：新增 OpenDesign Go 多 Key 自动轮转——自贴多把 Key，正常粘滞当前；401/402/403/429 时当次请求自动换下一把并弹提示，可手动恢复 / 设为当前 / 设为默认模型。新增 GitHub 与 SSH 写代码入口：GitHub 登录或 Token、列仓库并克隆、本机仓库进对话 / 终端、SSH 主机快捷添加。只改 DSH Go，引擎与本地数据不受影响。"
 }
