@@ -1,0 +1,267 @@
+name: 舍人AI APK
+
+# Builds the signed 舍人AI APK on GitHub and publishes it to the
+# rolling dshgo-latest release in sheren-ai/releases. No APK is uploaded to
+# sheren.0xii.com or any server directory.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: Version name, for example 0.7.52
+        required: true
+        default: 0.7.52
+        type: string
+      version_code:
+        description: Android versionCode
+        required: true
+        default: "67"
+        type: string
+      notes:
+        description: Release notes stored in latest.json
+        required: false
+        default: "全新「舍 · 星火印章」图标、界面名称统一为舍人AI，桌宠换成原创小舍人。"
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  DSH_MAVEN_MIRRORS: "0"
+  SOURCE_REPO: sheren-ai/dshgo
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Free runner disk space
+        run: |
+          set -euo pipefail
+          sudo rm -rf \
+            /usr/share/dotnet \
+            /opt/ghc \
+            /usr/local/.ghcup \
+            /usr/local/share/boost \
+            /usr/share/swift \
+            /usr/local/lib/android/sdk/emulator \
+            /usr/local/lib/android/sdk/system-images
+          df -h /
+
+      - uses: actions/checkout@v4
+        with:
+          repository: sheren-ai/dshgo
+          ref: main
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: "3.47.7"
+          cache: true
+
+      - name: Prepare native build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends patchelf
+
+      - name: Install Android NDK 28.2.13676358
+        run: |
+          set -euo pipefail
+          ndk="$ANDROID_HOME/ndk/28.2.13676358"
+          if [ ! -d "$ndk" ]; then
+            sdkmanager=$(command -v sdkmanager || true)
+            [ -n "$sdkmanager" ] || sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+            set +o pipefail
+            yes | "$sdkmanager" "ndk;28.2.13676358" >/dev/null
+            set -o pipefail
+          fi
+          test -f "$ndk/source.properties"
+          echo "ANDROID_NDK_HOME=$ndk" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_ROOT=$ndk" >> "$GITHUB_ENV"
+
+      - name: Tune Gradle memory for the hosted runner
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('app/android/gradle.properties')
+          s = p.read_text()
+          lines = []
+          for line in s.splitlines():
+              if line.startswith('org.gradle.jvmargs='):
+                  line = 'org.gradle.jvmargs=-Xmx3584m -XX:MaxMetaspaceSize=768m -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError'
+              elif line.startswith('kotlin.daemon.jvmargs='):
+                  line = 'kotlin.daemon.jvmargs=-Xmx1024m'
+              elif line.startswith('org.gradle.workers.max='):
+                  line = 'org.gradle.workers.max=1'
+              elif line.startswith('org.gradle.parallel='):
+                  line = 'org.gradle.parallel=false'
+              lines.append(line)
+          for extra in ['org.gradle.parallel=false', 'org.gradle.daemon=false']:
+              key = extra.split('=', 1)[0] + '='
+              lines = [line for line in lines if not line.startswith(key)]
+              lines.append(extra)
+          for extra in [
+              'systemProp.org.gradle.internal.http.connectionTimeout=60000',
+              'systemProp.org.gradle.internal.http.socketTimeout=60000',
+              'systemProp.org.gradle.internal.repository.max.tentatives=5',
+              'systemProp.org.gradle.internal.repository.initial.backoff=1000',
+          ]:
+              key = extra.split('=', 1)[0] + '='
+              lines = [line for line in lines if not line.startswith(key)]
+              lines.append(extra)
+          p.write_text('\n'.join(lines) + '\n')
+          PY
+
+      - name: Materialize the Sheren DSH Go signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          : "${KEYSTORE_BASE64:?missing ANDROID_KEYSTORE_BASE64}"
+          : "${STORE_PASSWORD:?missing ANDROID_KEYSTORE_PASSWORD}"
+          : "${KEY_ALIAS:?missing ANDROID_KEY_ALIAS}"
+          : "${KEY_PASSWORD:?missing ANDROID_KEY_PASSWORD}"
+          store="$RUNNER_TEMP/sheren-dshgo-release.jks"
+          umask 077
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$store"
+          cat > app/android/key.properties <<EOF
+          storeFile=$store
+          storePassword=$STORE_PASSWORD
+          keyAlias=$KEY_ALIAS
+          keyPassword=$KEY_PASSWORD
+          EOF
+          umask 022
+
+      - name: Restore the prebuilt arm64 runtime
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release download runtime-arm64-v8a --repo "$SOURCE_REPO" \
+            --pattern runtime-arm64-v8a.tar.gz --dir "$RUNNER_TEMP" --clobber
+          echo "892a5140028a645d794e7c252e9fc5b47ff9b3ec1f2ae3beac6e7477614dd85a  $RUNNER_TEMP/runtime-arm64-v8a.tar.gz" | sha256sum -c -
+          mkdir -p runtime/out
+          tar -xzf "$RUNNER_TEMP/runtime-arm64-v8a.tar.gz" -C runtime/out
+          test -s runtime/out/arm64-v8a/assets/runtime/rootfs-arm64-v8a.tar.xz
+          gh release download runtime-arm64-v8a --repo "$SOURCE_REPO" \
+            --pattern companion-pack-whale-girl.zip --dir "$RUNNER_TEMP" --clobber
+          mkdir -p app/assets/companion
+          mv "$RUNNER_TEMP/companion-pack-whale-girl.zip" app/assets/companion/whale-girl.zip
+          echo "3aff0e7ee256dcf5a48287b25333570a0e6dc755472be851faee64a8578668a8  app/assets/companion/whale-girl.zip" | sha256sum -c -
+
+      - name: Restore Gradle dependency cache
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          set -euo pipefail
+          cache="$RUNNER_TEMP/gradle-cache"
+          mkdir -p "$cache"
+          for part in 00 01 02 03; do
+            gh release download runtime-arm64-v8a --repo "$SOURCE_REPO" \
+              --pattern "gradle-modules-2.tar.gz.part$part" --dir "$cache" --clobber
+          done
+          cat "$cache"/gradle-modules-2.tar.gz.part* > "$RUNNER_TEMP/gradle-modules-2.tar.gz"
+          echo "7eb016c42f58bde079927cbb9556ddd9ccd8147ef6581562ddd70382713503df  $RUNNER_TEMP/gradle-modules-2.tar.gz" | sha256sum -c -
+          mkdir -p "$HOME/.gradle/caches"
+          tar -xzf "$RUNNER_TEMP/gradle-modules-2.tar.gz" -C "$HOME/.gradle/caches"
+          test -d "$HOME/.gradle/caches/modules-2/files-2.1"
+
+      - name: Build the signed arm64 APK
+        env:
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+        run: |
+          set -euo pipefail
+          bash tooling/build-apk.sh -f arm64 --release -n "$VERSION_CODE" \
+            --build-name "$VERSION_NAME" --no-star -- --no-shrink
+
+      - name: Verify the APK signature and manifest
+        env:
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+        run: |
+          set -euo pipefail
+          apk=app/build/app/outputs/flutter-apk/app-arm64-release.apk
+          tools="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$tools/apksigner" verify --verbose --print-certs "$apk"
+          "$tools/apksigner" verify --print-certs "$apk" | grep -q 'CN=Sheren DSH Go'
+          "$tools/aapt2" dump badging "$apk" | grep -q 'package: name=.com.sheren.app.dshgo.'
+          "$tools/aapt2" dump badging "$apk" | grep -q "versionCode='$VERSION_CODE'"
+          "$tools/aapt2" dump badging "$apk" | grep -q "versionName='$VERSION_NAME'"
+
+      - name: Prepare GitHub Release assets
+        env:
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          apk=app/build/app/outputs/flutter-apk/app-arm64-release.apk
+          cp "$apk" "dist/sheren-dshgo-${VERSION_NAME}.apk"
+          python3 - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          version = os.environ['VERSION_NAME']
+          name = f'sheren-dshgo-{version}.apk'
+          data = Path('dist', name).read_bytes()
+          url = f'https://github.com/sheren-ai/releases/releases/download/dshgo-latest/{name}'
+          manifest = {
+              'versionCode': int(os.environ['VERSION_CODE']),
+              'versionName': version,
+              'apkUrl': url,
+              'mirrorUrl': url,
+              'sizeBytes': len(data),
+              'sha256': hashlib.sha256(data).hexdigest(),
+              'notes': os.environ.get('NOTES', ''),
+          }
+          Path('dist/latest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=4) + '\n', encoding='utf-8')
+          print(json.dumps({k: manifest[k] for k in ('versionCode', 'versionName', 'sizeBytes', 'sha256')}, ensure_ascii=False))
+          PY
+          sha256sum dist/* > dist/SHA256SUMS
+
+      - name: Publish to sheren-ai/releases (dshgo-latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION_NAME: ${{ inputs.version_name }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          : "${GH_TOKEN:?missing GITHUB_TOKEN}"
+          repo=sheren-ai/releases
+          tag=dshgo-latest
+          if ! gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
+            gh release create "$tag" --repo "$repo" --title "舍人AI" \
+              --notes "$NOTES" --latest=false
+          fi
+          gh release view "$tag" --repo "$repo" --json assets --jq '.assets[].name' |
+            while IFS= read -r asset; do
+              case "$asset" in
+                sheren-dshgo-*.apk)
+                  gh release delete-asset "$tag" "$asset" --repo "$repo" -y
+                  ;;
+              esac
+            done
+          gh release upload "$tag" --repo "$repo" --clobber \
+            "dist/sheren-dshgo-${VERSION_NAME}.apk" dist/latest.json dist/SHA256SUMS
+          gh release view "$tag" --repo "$repo" --json url,assets --jq '{url, assets: [.assets[].name]}'
+
+      - name: Keep the built assets on the workflow run
+        uses: actions/upload-artifact@v4
+        with:
+          name: sheren-dshgo-${{ inputs.version_name }}
+          path: dist/
+          retention-days: 14
+
+      - name: Remove the signing key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/sheren-dshgo-release.jks" app/android/key.properties
