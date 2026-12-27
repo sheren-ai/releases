@@ -1,5 +1,7 @@
 # Android 发布产物
 
+> **2026-12-27 用户硬性新规**：APK 构建用 GitHub 的构建（GitHub Actions）；APK 只放 GitHub Release，**禁止**再上传 / 同步 / 镜像到 sheren.0xii.com 或 shawn 服务器。下面旧的国内镜像 / 服务器同步步骤作废。
+
 当前版本：舍人 Android `0.7.29`（versionCode 44）；舍人 DSH Go `0.7.34-dshgo`（versionCode 49）。
 
 ## 两个 App（2026-12-25 起）
@@ -25,7 +27,7 @@ DSH Go 的 Release tag 固定用滚动 tag `dshgo-latest`，创建时 `--latest=
 {
   "versionCode": 44,
   "versionName": "0.7.29",
-  "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
+  "apkUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
   "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
   "sizeBytes": 35704423,
   "sha256": "e40d0a2a6ebf560c48f2c425b85613aecd4675403268586bb702dac31163019c",
@@ -33,14 +35,14 @@ DSH Go 的 Release tag 固定用滚动 tag `dshgo-latest`，创建时 `--latest=
 }
 ```
 
-App 读 `releases/latest/download/latest.json`；失败回退 `https://sheren.0xii.com/download/android/latest.json`。
+App 读 `releases/latest/download/latest.json`；不再回退 `sheren.0xii.com`。
 
-0.7.10 起清单的 `apkUrl` 优先写国内镜像 `https://sheren.0xii.com/download/sheren-native.apk`，`mirrorUrl` 写 GitHub Release 资产作为回退（`UpdateManager` 先下 `apkUrl`，失败再下 `mirrorUrl`）。GitHub 资产在手机网络下会超时，不要再把 `apkUrl` 写成 `release-assets.githubusercontent.com`。
+2026-12-27 新规：清单的 `apkUrl` / `mirrorUrl` 只写 GitHub Release 资产；不再写 `sheren.0xii.com` 国内镜像。
 
 ## 发版检查
 
 1. release APK 签名验证通过，`aapt2 dump badging` 的 versionCode/versionName 与清单一致；
 2. 计算 APK sizeBytes / sha256 写入清单；
-3. 创建 GitHub Release 并上传 APK + latest.json（manifest 的 `apkUrl` 写 sheren 镜像、`mirrorUrl` 写 GitHub 资产）；
+3. 创建 GitHub Release 并上传 APK + latest.json（`apkUrl` / `mirrorUrl` 只指向 GitHub Release 资产）；
 4. 更新本目录 `android/latest.json`；
-5. 同步 sheren.0xii.com 的 latest.json / APK 作为回退。
+5. **禁止**同步 sheren.0xii.com / shawn 服务器；APK 只留在 GitHub Release。
