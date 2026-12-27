@@ -3,7 +3,7 @@
     "versionName": "0.7.40-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
     "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.40.apk",
-    "sizeBytes": 305046432,
-    "sha256": "ac4c08ebe341f85096ac7a9fbeaa85feb791a149483055c123fef2c492d588ea",
-    "notes": "舍人AI DSH Go 0.7.40-dshgo：首页聊天页新增「统计」按钮，点开直接看统计数据（统计总入口全屏显示，旧数据先显示、后台刷新）。原来的权限与数据源管理在统计页右上角「数据源与权限」。只改 DSH Go，本地数据、登录与引擎不受影响。"
+    "sizeBytes": 305046739,
+    "sha256": "affe3d461eb9cf87b2bdc855f85928a96818316911f756f9dd234a11a12e44a8",
+    "notes": "舍人AI DSH Go 0.7.40-dshgo：首页聊天页面新增「统计」按钮（新对话空态和已有对话的顶栏都有），点开直接看统计数据（统计总入口全屏显示，旧数据先显示、后台刷新）。原来的权限与数据源管理在统计页右上角「数据源与权限」。只改 DSH Go，本地数据、登录与引擎不受影响。"
 }
