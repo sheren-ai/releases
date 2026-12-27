@@ -1,9 +1,9 @@
 {
-    "versionCode": 59,
-    "versionName": "0.7.44-dshgo",
+    "versionCode": 60,
+    "versionName": "0.7.45-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.44.apk",
-    "sizeBytes": 305160551,
-    "sha256": "75bb631ab0cd886ebda8797a727205de3b929579205a11541f0241a7a4d0152d",
-    "notes": "舍人AI DSH Go 0.7.44-dshgo：模型渠道融合成四类——官方、订阅、自定义、第三方。OpenDesign Go 归入「第三方」：配置页可改 Base URL（默认地址）、自动获取模型，多把 Key 全部列出，新增模型列表页；舍人AI 标「走舍人AI 网关」，OpenDesign 标「直连」；去掉切换模型 / Key 的明显提示。修复聊天里模型列表刷新时点选不生效。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.45.apk",
+    "sizeBytes": 305184927,
+    "sha256": "def88e10c225fa7dd445a1938c250d2bf8555186fc744eadacfa4fdd2b60419f",
+    "notes": "舍人AI DSH Go 0.7.45-dshgo：GitHub 与 SSH 页改版——仓库支持分类（全部 / 私有 / 公开 / 我的 / 组织·协作），本机仓库支持分类；支持勾选多个仓库批量拉取 / 更新；点「拉取」后台直接 git clone / git pull，不再需要打开终端按回车；显示成功 / 失败结果和原因，可点「查看文件」直接浏览代码。"
 }
