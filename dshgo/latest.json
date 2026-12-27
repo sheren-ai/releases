@@ -1,9 +1,9 @@
 {
-    "versionCode": 62,
-    "versionName": "0.7.47-dshgo",
+    "versionCode": 63,
+    "versionName": "0.7.48-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.47.apk",
-    "sizeBytes": 305185893,
-    "sha256": "3e1c9550a4bef319f0d5783c8e1a05585b3aab1bee3ae7b9d926697b62a6d3de",
-    "notes": "舍人AI DSH Go 0.7.47-dshgo：① 统计页返回先按 HTML 历史走（子页 → 统计首页 → 再回首页；系统返回和顶栏返回都一样，刷新后重置）；② 找回 0.7.43 改默认项目路径后找不到的旧会话（旧目录的会话重新显示在抽屉里）；③ 修点「支付通知」去系统设置后回来掉登录（舍人AI 登录状态跨重启保留），支付通知改用独立监听（不依赖伴侣开关）。另含 0.7.46 的 OpenDesign Go 模型进聊天选择器 / 新对话默认修复。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.48.apk",
+    "sizeBytes": 305195686,
+    "sha256": "e9b2ed00ed37114c4f9358f434caf5f6efd772d4bc392664cabf637fe90d9e12",
+    "notes": "舍人AI DSH Go 0.7.48-dshgo：修 GitHub 拉取提示「当前引擎不支持后台终端」——Host 终端不可用时自动改用会话终端后台执行 git clone / git pull，不再需要开终端；批量拉取照旧。新增「拉取设置」：可改默认拉取目录（默认项目内 code，支持相对项目根或 /root/ 下绝对路径），并支持克隆任意 Git 地址（GitHub / GitLab / Gitee / 自建 Git 的 HTTPS / SSH 地址）。"
 }
