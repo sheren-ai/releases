@@ -1,9 +1,9 @@
 {
-    "versionCode": 58,
-    "versionName": "0.7.43-dshgo",
+    "versionCode": 59,
+    "versionName": "0.7.44-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.43.apk",
-    "sizeBytes": 305156339,
-    "sha256": "35dfa5d8e52fafb36ef85f7a7a84db37bb8c0f39716768e29219977f9c767a3a",
-    "notes": "舍人AI DSH Go 0.7.43-dshgo：重做「数据源与权限」页——改成简洁的设置式列表，只留 4 个数据源（手机使用 / 运动健康 / 支付通知 / 支付页面）及开启状态、立即同步和项目 AGENTS.md；去掉项目路径、长说明与多余入口。默认项目 / 数据 / 统计 / 代码路径和内置统计页文件名全部改成英文（sheren、data、stats、code 等），旧数据自动迁移，用户自己起的中文名保留。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.44.apk",
+    "sizeBytes": 305160551,
+    "sha256": "75bb631ab0cd886ebda8797a727205de3b929579205a11541f0241a7a4d0152d",
+    "notes": "舍人AI DSH Go 0.7.44-dshgo：模型渠道融合成四类——官方、订阅、自定义、第三方。OpenDesign Go 归入「第三方」：配置页可改 Base URL（默认地址）、自动获取模型，多把 Key 全部列出，新增模型列表页；舍人AI 标「走舍人AI 网关」，OpenDesign 标「直连」；去掉切换模型 / Key 的明显提示。修复聊天里模型列表刷新时点选不生效。"
 }
