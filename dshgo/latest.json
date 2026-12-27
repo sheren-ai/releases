@@ -1,9 +1,9 @@
 {
-    "versionCode": 57,
-    "versionName": "0.7.42-dshgo",
+    "versionCode": 58,
+    "versionName": "0.7.43-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.42.apk",
-    "sizeBytes": 305152438,
-    "sha256": "118439835737ae5e568aadd928c69f9ee63e5d23be0e4629a6db1f49fb05dcbf",
-    "notes": "舍人AI DSH Go 0.7.42-dshgo：统计体验改版——统计首页直接展示 6 类数字，去掉「统计总入口」标题与数据保存提示；数字卡可点进明细。手机使用 / 运动健康 / 账单 / 抖音 / 小红书 / 欧路词典每页补全趋势、排行、明细并适配手机。修复统计页外层抢滚动导致上滑只能动一点。数据源与权限新增「项目 AGENTS.md」维护入口，可直接改本地规则。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.43.apk",
+    "sizeBytes": 305156339,
+    "sha256": "35dfa5d8e52fafb36ef85f7a7a84db37bb8c0f39716768e29219977f9c767a3a",
+    "notes": "舍人AI DSH Go 0.7.43-dshgo：重做「数据源与权限」页——改成简洁的设置式列表，只留 4 个数据源（手机使用 / 运动健康 / 支付通知 / 支付页面）及开启状态、立即同步和项目 AGENTS.md；去掉项目路径、长说明与多余入口。默认项目 / 数据 / 统计 / 代码路径和内置统计页文件名全部改成英文（sheren、data、stats、code 等），旧数据自动迁移，用户自己起的中文名保留。"
 }
