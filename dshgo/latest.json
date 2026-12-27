@@ -1,9 +1,9 @@
 {
-    "versionCode": 54,
-    "versionName": "0.7.39-dshgo",
+    "versionCode": 55,
+    "versionName": "0.7.40-dshgo",
     "apkUrl": "/download/sheren-dshgo.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.39.apk",
-    "sizeBytes": 305045259,
-    "sha256": "e42c58c029a27959e1cb49906bdc580adcb7115725f7471903c07df59d0d70b4",
-    "notes": "舍人AI DSH Go 0.7.39-dshgo（修复应用内更新）：App 内「检查更新」现在只拉舍人AI DSH Go 自己的发版，不再拉上游 DSH Go 的安装包（包名/签名不同所以装不上）。优先走 sheren.0xii.com 的更新清单，站点失败再走舍人 GitHub 的 dshgo-latest 清单；下载先走 sheren.0xii.com，回退舍人 GitHub 同版本 APK。升级后自动检查更新默认改回打开，旧的上游更新缓存会自动清掉。其他不变，本地数据、登录与引擎 runtime 均不受影响。"
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.40.apk",
+    "sizeBytes": 305046432,
+    "sha256": "ac4c08ebe341f85096ac7a9fbeaa85feb791a149483055c123fef2c492d588ea",
+    "notes": "舍人AI DSH Go 0.7.40-dshgo：首页聊天页新增「统计」按钮，点开直接看统计数据（统计总入口全屏显示，旧数据先显示、后台刷新）。原来的权限与数据源管理在统计页右上角「数据源与权限」。只改 DSH Go，本地数据、登录与引擎不受影响。"
 }
