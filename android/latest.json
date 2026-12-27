@@ -1,7 +1,7 @@
 {
     "versionCode": 44,
     "versionName": "0.7.29",
-    "apkUrl": "https://sheren.0xii.com/download/sheren-native.apk",
+    "apkUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
     "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/v0.7.29/sheren-0.7.29.apk",
     "sizeBytes": 35704423,
     "sha256": "e40d0a2a6ebf560c48f2c425b85613aecd4675403268586bb702dac31163019c",
