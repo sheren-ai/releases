@@ -96,7 +96,7 @@ jobs:
               if line.startswith('org.gradle.jvmargs='):
                   line = 'org.gradle.jvmargs=-Xmx3584m -XX:MaxMetaspaceSize=768m -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError'
               elif line.startswith('kotlin.daemon.jvmargs='):
-                  line = 'kotlin.daemon.jvmargs=-Xmx1024m'
+                  line = 'kotlin.daemon.jvmargs=-Xmx2048m'
               elif line.startswith('org.gradle.workers.max='):
                   line = 'org.gradle.workers.max=1'
               elif line.startswith('org.gradle.parallel='):
