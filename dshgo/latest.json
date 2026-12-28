@@ -1,9 +1,9 @@
 {
-    "versionCode": 67,
-    "versionName": "0.7.52",
-    "apkUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.52.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.52.apk",
-    "sizeBytes": 303285814,
-    "sha256": "9fab38c3adf6bb146676f4a3ad738eb9a54de5f7838821b40d795a836fbfb0f9",
-    "notes": "全新「舍 · 星火印章」图标、界面名称统一为舍人AI，桌宠换成原创小舍人。"
+    "versionCode": 68,
+    "versionName": "0.7.53",
+    "apkUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.53.apk",
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.53.apk",
+    "sizeBytes": 303335361,
+    "sha256": "b30944de9aa7b5c5185a2f4a562c76085dd6a5d75a3298dc31b3da51f1dfe41b",
+    "notes": "本机自动构建发布 app-v0.7.53"
 }
