@@ -1,9 +1,9 @@
 {
-    "versionCode": 69,
-    "versionName": "0.7.55",
-    "apkUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.55.apk",
-    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.55.apk",
-    "sizeBytes": 318070620,
-    "sha256": "82be3a5d2d6e698707b979495ad438b4fd258de012d7adeb51d6dd7a18e1263e",
-    "notes": "本机自动构建发布 app-v0.7.55"
+    "versionCode": 70,
+    "versionName": "0.7.61",
+    "apkUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.61.apk",
+    "mirrorUrl": "https://github.com/sheren-ai/releases/releases/download/dshgo-latest/sheren-dshgo-0.7.61.apk",
+    "sizeBytes": 318080355,
+    "sha256": "21fae3ade189d9a8a9273cf329d02b7d871b0db585101441af0fd386817a19ff",
+    "notes": "本机自动构建发布 app-v0.7.61"
 }
