@@ -4,6 +4,7 @@
 
 - 每次对话 / 任务开始前：所有舍人仓都先拉取远端并快进（`backend/deploy/scripts/pull-all.ps1`）
 - 每次对话 / 任务结束后：所有舍人仓有改动就提交并推送，不用等确认（`backend/deploy/scripts/commit-all.ps1 -Message "…"`）
+- **舍人经验统一回写 sheren-skills（2026-12-29 用户要求）**：凡是关于舍人的经验 / 踩坑 / 操作流程，写进 `../sheren-skills` 对应 skill 的 `SKILL.md` / `references/`，不要只留在个人 notes 或对话；改完 commit + push。
 - **Git 死规矩（2026-12-27 用户要求，硬性）**：每一次改动代码都要按「改动前先拉 → 改 → 改完再拉一遍 → 再提交并推送」执行，不是每个对话只拉一次；不用等确认。详见主仓 `AGENTS.md`。
 - Sheren 项目的所有资源只放这些仓里（代码、文档、配置、截图、素材、构建产物、部署配置），不散落到仓外其它目录
 - 发版仓只放构建产物 / 配置 / 插件包；项目管理数据在 Sheren 共享区；MCP 唯一实现在 Sheren Web `/mcp`（AgentOS 作为 MCP 客户端；backend 不再有 sheren-mcp）
